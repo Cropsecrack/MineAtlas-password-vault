@@ -53,3 +53,6 @@ Because **MineAtlas Password Vault** is a single self-contained HTML file (`pass
 
 * **100% Client-Side**: No passwords, master keys, or analytics are ever transmitted over the network.
 * **Browser Storage**: Encrypted vault data is stored locally under `localStorage` (`mineatlas_vault_v1`). Clearing browser site data will permanently remove stored vault entries unless you have exported an encrypted `.json` backup.
+
+
+Visit our site right here! : https://cropsecrack.github.io/MineAtlas-password-vault/
